@@ -1,0 +1,72 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+    "edit_predictions": {
+        "mode": "eager",
+        "copilot": {
+            "enable_next_edit_suggestions": false,
+        },
+    },
+    "icon_theme": "VSCode Icons for Zed (Dark Official Icons)",
+    "toolbar": {
+        "breadcrumbs": true,
+    },
+    "minimap": {
+        "thumb": "hover",
+        "show": "never",
+    },
+    "max_tabs": 5,
+    "autoscroll_on_clicks": true,
+    "vertical_scroll_margin": 5.0,
+    "scroll_beyond_last_line": "vertical_scroll_margin",
+    "which_key": {
+        "enabled": true,
+    },
+    "agent": {
+        "favorite_models": [],
+        "inline_assistant_model": {
+            "provider": "anthropic",
+            "model": "claude-sonnet-4-5-latest",
+        },
+        "model_parameters": [],
+    },
+    "features": {
+        "edit_prediction_provider": "copilot",
+    },
+    "session": {
+        "trust_all_worktrees": true,
+    },
+    "project_panel": {
+        "auto_fold_dirs": false,
+    },
+    "preview_tabs": {
+        "enabled": true,
+    },
+    "cursor_blink": false,
+    "buffer_font_weight": 500.0,
+    "buffer_font_family": "Agave",
+    "show_whitespaces": "all",
+    "indent_guides": {
+        "enabled": true,
+    },
+    "tab_size": 4,
+    "base_keymap": "VSCode",
+    "ui_font_size": 14,
+    "buffer_font_size": 20.0,
+    "theme": {
+        "mode": "dark",
+        "light": "Dracula Light (Alucard)",
+        "dark": "Dracula",
+    },
+    "bottom_dock_layout": "left_aligned",
+    "close_on_file_delete": true,
+    "preferred_line_length": 140,
+    "soft_wrap": "preferred_line_length",
+    "use_auto_surround": true,
+}
