@@ -1,0 +1,44 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+    {
+        "context": "Workspace",
+        "bindings": {
+            "shift shift": "file_finder::Toggle",
+            "ctrl-shift-/": "workspace::ToggleRightDock",
+            "ctrl-b": "workspace::ToggleLeftDock",
+            "ctrl-shift-e": "project_panel::ToggleFocus",
+        },
+    },
+    {
+        "context": "Editor",
+        "bindings": {
+            "shift g": "editor::GoToDefinition",
+            "shift i": "editor::GoToImplementation",
+            "shift r": "editor::Rename",
+            "alt-d": [
+                "editor::SelectNext",
+                {
+                    "replace_newest": false,
+                },
+            ],
+        },
+    },
+    {
+        "context": "Editor && edit_predictions",
+        "bindings": {
+            "shift tab": "editor::AcceptEditPrediction",
+        },
+    },
+    {
+        "context": "Workspace || Terminal || Editor",
+        "bindings": {
+            "ctrl-d": "terminal_panel::Toggle",
+        },
+    },
+]
